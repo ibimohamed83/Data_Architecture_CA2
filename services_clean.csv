@@ -1,0 +1,7 @@
+service_id,service_name,service_type,required_slice_type,latency_requirement,bandwidth_requirement,business_priority
+S_001,Mobile Internet,Traditional Telecom,eMBB,Medium,High,High
+S_002,Voice Call,Traditional Telecom,Standard,Medium,Low,Medium
+S_003,SMS,Traditional Telecom,Standard,Low,Low,Low
+S_004,Immersive Communication,6G,eMBB,Low,Very High,High
+S_005,Autonomous Vehicle Communication,6G,URLLC,Ultra Low,Medium,Critical
+S_006,Massive IoT,6G,mMTC,Medium,Low,Medium
